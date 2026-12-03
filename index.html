@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+        <title>Subscribe to newsletter</title>
+    </head>
+    <body>
+        <main class="hero" id="hero">
+           <img src="./images/mobile_img.svg" alt="Newsletter illustration">
+           
+           <div class="content">
+               <div class="description">
+                <h2>Stay updated!</h2>
+                <p>Join 60,000+ product managers receiving monthly updates on:</p>
+                <ul>
+                    <li><svg class="icon" xmlns="http://www.w3.org/2000/svg" width="21" height="21" viewBox="0 0 21 21"><g fill="none"><circle cx="10.5" cy="10.5" r="10.5" fill="#FF6155"/><path stroke="#FFF" stroke-width="2" d="M6 11.381 8.735 14 15 8"/></g></svg><span>Product discovery and building what matters</span></li>
+                    <li><svg class="icon" xmlns="http://www.w3.org/2000/svg" width="21" height="21" viewBox="0 0 21 21"><g fill="none"><circle cx="10.5" cy="10.5" r="10.5" fill="#FF6155"/><path stroke="#FFF" stroke-width="2" d="M6 11.381 8.735 14 15 8"/></g></svg><span>Measuring to ensure updates are a success</span></li>
+                    <li><svg class="icon" xmlns="http://www.w3.org/2000/svg" width="21" height="21" viewBox="0 0 21 21"><g fill="none"><circle cx="10.5" cy="10.5" r="10.5" fill="#FF6155"/><path stroke="#FFF" stroke-width="2" d="M6 11.381 8.735 14 15 8"/></g></svg><span>And much more!</span></li>
+                </ul>
+               </div>
+
+               <form id="form">
+                <div class="error-wrap">
+                    <label for="email">Email address</label>
+                    <span id="error"></span>
+                </div>
+                <div class="email-wrap">
+                    <input type="email" id="email" placeholder="example@gmail.com">
+                    <button id="button" type="submit">Subscribe to monthly newsletter</button>
+                </div>
+               </form>
+           </div>
+        </main>
+        <section class="success hidden" id="success-message">
+            <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64"><defs><linearGradient id="a" x1="100%" x2="0%" y1="0%" y2="100%"><stop offset="0%" stop-color="#FF6A3A"/><stop offset="100%" stop-color="#FF527B"/></linearGradient></defs><g fill="none"><circle cx="32" cy="32" r="32" fill="url(#a)"/><path stroke="#FFF" stroke-width="4" d="m18.286 34.686 8.334 7.98 19.094-18.285"/></g></svg>
+            <h2>Thanks for subscribing!</h2>
+            <p>A confirmation message has been sent to <span id="user-email"></span>.Please open it and click the button inside to confirm your subscription.</p>
+            <button id="dismiss-button" type="button">Dismiss message</button>
+        </section>
+        <script src="script.js"></script>
+    </body>
+</html>
